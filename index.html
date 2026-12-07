@@ -72,7 +72,7 @@
 
   <svg class="rule" aria-hidden="true"><use href="#rule"/></svg>
 
-  <p>Two mods for TAOM (Tales from the Age of Men), the Lord of the Rings mod for Mount &amp; Blade II: Bannerlord 1.5.7. Each one is a separate module you add to Bannerlord's <code>Modules</code> folder next to TAOM.</p>
+  <p>Two mods for TAOM (Tales from the Age of Men), the Lord of the Rings mod for Mount &amp; Blade II: Bannerlord 1.5.7. Each one is a separate module you add to Bannerlord's <code>Modules</code> folder next to TAOM. Further down: a link to Coodsz's co-op tools and the full <a href="#load-order">load order</a>.</p>
 
 
   <figure class="plate">
@@ -86,7 +86,7 @@
     <p class="meta"><span data-version="aio">Latest version</span> &middot; Bannerlord 1.5.7 &middot; TAOM 2.0.41 or newer</p>
 
     <p class="lead">Makes popular Bannerlord mods work with TAOM 2.0.41 or newer on Bannerlord 1.5.7. Single player only for now. It doesn't edit or replace those mods; install them from their own pages.</p>
-    <p>Each mod has its own group in Mod Options (MCM), on the "TAOM AIO Compatibility Patch" page, with a main switch first. A switch only does something when its mod is ticked. Changing a main switch needs a restart; each setting's description says whether it needs a restart, applies from the next battle or can be changed mid-game.</p>
+    <p>Each mod has its own group in Mod Options (MCM), on the "TAOM AIO Compatibility Patch" page, with a main switch first. The group "TAOM itself" holds the entries that need no other mod. A switch only does something when its mod is ticked. Changing a main switch needs a restart; each setting's description says whether it needs a restart, applies from the next battle or can be changed mid-game.</p>
 
     <div class="actions">
       <a class="btn primary" data-download="aio" href="https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest"><svg aria-hidden="true"><use href="#i-down"/></svg><span>Download</span></a>
@@ -99,52 +99,53 @@
     <h3>Install</h3>
     <ol>
       <li>Install TAOM and the mods you want from their own pages.</li>
-      <li>Put the <code>TAOM-AIO-Compat</code> folder from the zip into Bannerlord's <code>Modules</code> folder.</li>
-      <li>In the launcher, tick "TAOM AIO Compatibility Patch" right after TAOM, above the mods it covers.</li>
+      <li>Put the <code>TAOM-AIO-Compat</code> folder from the zip into Bannerlord's <code>Modules</code> folder. To update, replace the old folder.</li>
+      <li>In the launcher, tick "TAOM AIO Compatibility Patch" below TAOM Map and above the other mods it covers. Only Artems Chariots goes above it. The full list is under <a href="#load-order">Load order</a>.</li>
     </ol>
     <p>Not showing in the launcher? The folder is probably one level too deep. <code>Modules\TAOM-AIO-Compat</code> must hold <code>SubModule.xml</code> and <code>bin</code> directly.</p>
 
     <h3>Good to know</h3>
     <ul>
-      <li>Libraries: TAOM 2.0.41 provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.</li>
+      <li>Libraries: TAOM provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.</li>
       <li>Single player only for now.</li>
-      <li>Immortalis: covered by the switches "Armour kinds for Immortalis" and "TAOM's rules next to Immortalis" and one Diplomacy setting. They do nothing unless Immortalis TAOM is ticked.</li>
-      <li>Don't tick TAOM Voices on Bannerlord 1.5.7.</li>
+      <li>Immortalis: covered by the switches "Armour kinds for Immortalis" and "TAOM's rules next to Immortalis" and one Diplomacy setting. They do nothing unless Immortalis TAOM is ticked. Tick it last.</li>
+      <li>Artem's mods: Artems Chariots goes above the AIO, his other mods below it.</li>
       <li>Update notice: the mod tells you at the main menu when a new version is out. To turn it off: Mod Options &gt; TAOM AIO Compatibility Patch &gt; Warnings &gt; "Check for updates at the main menu".</li>
     </ul>
 
     <details>
       <summary>What each switch does</summary>
       <ul>
-        <li>Retinues: its Troops button on TAOM's map bar and its editor button on TAOM's encyclopedia pages.</li>
+        <li>TAOM itself, pause menu and map bar: TAOM's pause menu grows to show every button, so "Exit to Main Menu" stays in view when other mods add theirs. The Fiefs and Cheats buttons on TAOM's map bar get TAOM's own icons and names.</li>
+        <li>TAOM itself, names: an item's culture tag comes first, e.g. "[Mordor] Fine Uruk Sword VI". TAOM's caravan troops, the Mordor and Dol Guldur militia and the Dol Guldur spider riders get a culture tag, e.g. "[Erebor] Caravan Guard".</li>
+        <li>TAOM itself, vanilla items: "Hide unused vanilla items" takes vanilla gear that nobody in a TAOM campaign wears out of shops, loot, workshop output and prizes; "TAOM names for vanilla items" gives 146 vanilla items a Middle-earth name and puts a people's tag in front of 451 pieces, e.g. "[Harwan] Sashed Scarlet Robe". In a new campaign a town's shop does not start with other peoples' gear; the Falchion is Harad's weapon and the Steppe War Bow is Rh&ucirc;n's.</li>
+        <li>TAOM itself, recruits: volunteers you cannot recruit yet show their tier when you hover over them.</li>
+        <li>TAOM itself, tournaments: one bet per tournament, before your round one match. Off: a bet before every round, as in the game.</li>
+        <li>TAOM itself, sellswords: new campaigns get four more mercenary companies, the Hill-clan Spears (Dunland), the Wainriders (Rh&ucirc;n), the Spears of Far Harad and the Variag Riders (Khand). A realm you lead cannot hire a mercenary company of the other side in the War of the Ring.</li>
+        <li>TAOM itself, horn blowers: TAOM's horn blowers also sound in campaign battles, sieges, sally-outs and Custom Battles started without TAOM's muster.</li>
+        <li>TAOM itself, stealth kits: each of the 30 peoples has a stealth kit in gear its own troops wear, and the enlistment kits of Khand, Shaghana, Abanissa and Harad hand out a bow of that people. Some kit pieces show a neighbouring people's tag, because TAOM dresses those peoples that way.</li>
+        <li>Artem Core: dwarves, trolls, Sauron, the Nazg&ucirc;l, TAOM's other creatures and the crews of mumak towers stay out of kill moves and the other paired moves of Artem's mods, which are made for human bodies. Artem's calendar button shows on TAOM's map bar, right of the clock. His mods come from his Patreon page (<a href="https://www.patreon.com/ArtemOfficial">patreon.com/ArtemOfficial</a>).</li>
+        <li>Artems Better Party Visuals: the extra map figures get their own race and are spaced for TAOM's smaller figure size. Spider broods get none, and foreign parties get none while TAOM hides troop counts.</li>
+        <li>Artems Chariots: TAOM's Wainrider chariots keep TAOM's rider animations; two new tier 6 chariot troops for Rh&ucirc;n and Khand; Middle-earth names and set prices for his items (Chariot Team 167,757, each cart 9,759: together the price of TAOM's own Wainrider War Chariot); his Hitch button is off by default.</li>
+        <li>Artems Cinematic Charges: while Immortalis is ticked, AI soldiers do not sprint.</li>
+        <li>Artems Cinematic Combat: cinematic moves start only where they can finish, and nobody stays unkillable after a kill move. Your mouse and keys start no moves for your hero while you command from above.</li>
+        <li>Artems Lively Animations: TAOM's creatures and anyone who can dual wield get no wounds and no scared reaction from Lively. Dwarves and hill trolls keep their spear-and-shield stance, and fleeing men keep their weapons.</li>
+        <li>Bodyguards: no crash entering towns, castles and villages. Escorts walk with you there and join you in hideouts; guard pay is a line in your daily wages; your culture's own guard troop comes first; its button shows on TAOM's hero page.</li>
+        <li>Diplomacy: Diplomacy works inside TAOM's diplomacy rules: it makes no peace where TAOM allows none, TAOM's own wars are not ended by war exhaustion, fiefs stay with their side, and its civil wars are off. Its war bar sits below TAOM's War of the Ring bar.</li>
+        <li>Dismemberment Plus: dismemberment that fits TAOM's races. Men are cut as usual; orcs, uruks, goblins, dwarves and male elves can only lose their head; trolls, Sauron and creatures are never cut.</li>
+        <li>Fourberie: guards against four known errors with TAOM's races and items. Its recruit button offers TAOM troops of the town's people at TAOM's prices, realm rulers cannot be murdered or kidnapped, and an optional map bar button (off by default) opens your base.</li>
         <li>Hold the Line: its Depth morale works under TAOM; TAOM's battle AI leads, culture discipline, TAOM's brace list, and a faster cavalry check for big battles.</li>
-        <li>Bodyguards: no crash entering towns, castles and villages; escorts there and in hideouts (single player); pay in the daily wage; your culture's guard troop; its button on TAOM's hero page.</li>
-        <li>Xorberax's Legacy: TAOM's trolls, mumakil, spiders and Sauron keep TAOM's own hit rules; banks tied to the town treasury; bleeding soldiers slow down instead of standing still.</li>
+        <li>Immersive Battlefields: sounds only, on your PC. A side with a living TAOM horn blower hears only TAOM's horn on a charge, and the game's own order sounds come back in sieges and hideouts.</li>
+        <li>Immortalis: "Armour kinds for Immortalis" tells Immortalis which of TAOM's and the Armory's armour pieces are mail, scale or plate, so its armour material rule works on them. "TAOM's rules next to Immortalis" keeps TAOM's starting gold, TAOM's looters and bandit sizes, and TAOM's companion limit. For <a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/15088">Immortalis TAOM</a> by Forever; no Immortalis file is included or changed.</li>
         <li>Improved Garrisons: TAOM's party, food and money rules stay in charge, with its garrison costs on top; TAOM defaults button.</li>
-        <li>Dismemberment Plus: dismemberment that fits TAOM's races; creatures are never cut.</li>
-        <li>Party Quality: doesn't reveal parties that TAOM's Hidden Hosts keeps hidden.</li>
-        <li>TAOM escape menu: every button fits in the pause menu.</li>
-        <li>Diplomacy (single player): Diplomacy works inside TAOM's diplomacy rules; its civil wars are off.</li>
-        <li>Fourberie (single player): guards against errors with TAOM's races and items; TAOM troops, prices and bandits.</li>
-        <li>Your realm: no mercenaries of the other side (single player).</li>
-        <li>Middle-earth sellswords: four mercenary companies in new campaigns.</li>
-        <li>More Formation Banners: back flags follow TAOM's banner rule.</li>
-        <li>Immersive Battlefields and Realistic Blood: sounds and looks that fit TAOM, on your PC.</li>
-        <li>TAOM item names: an item's culture tag comes first, e.g. "[Mordor] Fine Uruk Sword VI".</li>
-        <li>Tier Visual: weighted troops (&times;2, &times;3) keep their tier colour; TAOM colours; tier line on locked recruit slots.</li>
-        <li>Culture tags on troop names: TAOM's caravan troops, militia and spider riders get a culture tag, e.g. "[Erebor] Caravan Guard".</li>
-        <li>Horn blowers in battles and sieges (single player): TAOM's horn blowers, until now only in TAOM's muster battles, also in campaign battles, sieges, sally-outs and Custom Battles.</li>
-        <li>Armour kinds for Immortalis: adds TAOM's and the Armory's armour pieces to Immortalis' armour list in memory, so its armour material rule knows which pieces are mail, scale or plate. For <a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/15088">Immortalis TAOM</a> by Forever; no Immortalis file is included or changed.</li>
-        <li>TAOM's rules next to Immortalis: three settings keep TAOM's starting gold, TAOM's looters and bandit sizes, and TAOM's companion limit.</li>
-        <li>Vanilla items: "Hide unused vanilla items" (single player) takes vanilla pieces that nobody in a TAOM campaign wears out of shops, loot and prizes; "TAOM names for vanilla items" gives 146 vanilla items a Middle-earth name. In a new campaign a town's shop does not start with other peoples' gear; the Falchion is Harad's weapon and the Steppe War Bow is Rh&ucirc;n's.</li>
-        <li>Each people's own stealth kit and enlistment bow (single player): each of the 30 peoples has a stealth kit in gear its own troops wear, and the enlistment kits of Khand, Shaghana, Abanissa and Harad hand out a bow of that people. Some kit pieces show a neighbouring people's tag, because TAOM dresses those peoples that way.</li>
-        <li>Artem Core, Artems Cinematic Combat and Artems Cinematic Charges (single player, three switches): dwarves, trolls, Sauron, the Nazg&ucirc;l and TAOM's other creatures stay out of kill moves and the other paired moves; your mouse and keys start no moves for your hero while you command from above. His mods come from his Patreon page (<a href="https://www.patreon.com/ArtemOfficial">patreon.com/ArtemOfficial</a>).</li>
-        <li>Tournaments: one bet, in round one: you bet once, before your round one match. Off: a bet before every round, as in the game.</li>
-        <li>Mod buttons on TAOM's map bar: Retinues' Troops button, Artem's calendar, Diplomacy's war bar below TAOM's, an optional Fourberie button (off by default), and TAOM's own icons for Fiefs and Cheats.</li>
-        <li>Artems Lively Animations and Artems Better Party Visuals (single player, two switches): TAOM's creatures and anyone who can dual wield get no wounds and no scared reaction from Lively; the extra map figures get their own race and are spaced for TAOM's smaller figure size.</li>
-        <li>Artems Chariots (single player): TAOM's Wainrider chariots keep TAOM's rider animations; two new tier 6 chariot troops for Rh&ucirc;n and Khand; Middle-earth names and set prices for his items (Chariot Team 167,757, each cart 9,759: together the price of TAOM's own Wainrider War Chariot); his Hitch button is off by default.</li>
+        <li>More Formation Banners: back flags follow TAOM's banner rule. Only infantry carry them; trolls, the Nazg&ucirc;l, Saruman and Sauron carry none; the flag pole matches the soldier's people.</li>
+        <li>Party Quality: its rating counts TAOM's troop tiers up to 10, uses rating names that fit the party leader's people and keeps a lord's own party name. It shows no rating for parties that TAOM's Hidden Hosts keeps hidden.</li>
+        <li>Realistic Blood: looks only, on your PC. Beasts and TAOM's cave and hill trolls bleed by Realistic Blood's rules for people, with their hide counted as light armour.</li>
+        <li>Retinues: its Troops button on TAOM's map bar and its editor button on TAOM's encyclopedia pages. The fiefs of AI clans offer TAOM's recruits.</li>
+        <li>Tier Visual: weighted troops (&times;2, &times;3) keep their tier colour in the party screen; tier colours in a TAOM style.</li>
+        <li>Xorberax's Legacy: TAOM's trolls, mumakil, spiders and Sauron keep TAOM's own hit rules; banks tied to the town treasury; bleeding soldiers slow down instead of standing still.</li>
       </ul>
-      <p>The full load order and known issues are on the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat">GitHub page</a>.</p>
+      <p>The load order is <a href="#load-order">further down this page</a>. Known issues are on the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat#known-issues">GitHub page</a>.</p>
     </details>
 
     <p class="note"><strong>Reporting a bug:</strong> open an issue with your mod list and <code>Documents\Mount and Blade II Bannerlord\Logs\taom_aio_compat.log</code> renamed to <code>.txt</code>. Remove your Steam id and user name first.</p>
@@ -217,7 +218,7 @@
     <p class="meta">Single player &middot; Bannerlord 1.5.7 &middot; TAOM 2.0.42 &middot; AIO v1.5.68</p>
 
     <p class="lead">The load order, top to bottom in the launcher. Every module's own load-order rules are met in this order.</p>
-    <p>You can leave out any of the optional mods you don't use. Keep the ones you do use in the same order.</p>
+    <p>Everything below TAOM Map is optional, apart from the AIO itself. Leave out the mods you don't use and keep the ones you do use in the same order.</p>
 
     <ol class="load-order">
       <li>TAOM Dependencies <span class="ver">2.0.42</span></li>
@@ -235,28 +236,40 @@
       <li>Dual Wield <span class="ver">0.10.9</span></li>
       <li>TAOM <span class="ver">2.0.42</span></li>
       <li>TAOM Map <span class="ver">2.0.42</span></li>
+      <li>Artems Chariots <span class="ver">1.0.2</span></li>
       <li>TAOM AIO Compatibility Patch <span class="ver">1.5.68</span></li>
       <li>TAOM - Age of the Ring Music <span class="ver">1.1.0</span></li>
       <li>Xorberax's Legacy <span class="ver">1.0.8.8</span></li>
       <li>Diplomacy <span class="ver">1.5.7</span></li>
-      <li>Fourberie <span class="ver">1.5.7.0</span></li>
+      <li>Fourberie <span class="ver">1.5.7.2</span></li>
       <li>Bodyguards Reloaded <span class="ver">1.2.13</span></li>
-      <li>Retinues <span class="ver">2.0.0.16</span></li>
       <li>Dismemberment Plus <span class="ver">2.0.8.8</span></li>
-      <li>Realistic Blood <span class="ver">1.1.7</span></li>
-      <li>Perfect Fire Arrows <span class="ver">6.8.3</span></li>
+      <li>Realistic Blood <span class="ver">1.1.8</span></li>
+      <li>Perfect Fire Arrows <span class="ver">6.8.4</span></li>
       <li>Immersive Battlefields <span class="ver">3.7.0</span></li>
       <li>More Formation Banners <span class="ver">1.0.7</span></li>
       <li>Party Quality <span class="ver">1.2.3</span></li>
-      <li>Tier Visual <span class="ver">2.6</span></li>
+      <li>Tier Visual <span class="ver">1.4.6</span></li>
       <li>Improved Garrisons <span class="ver">4.3.1.0</span></li>
       <li>Hold the Line <span class="ver">b0.2.5</span></li>
       <li>TAOM Extra Loading Screens <span class="ver">1.0.2</span></li>
+      <li>Artem Core <span class="ver">1.0.5</span></li>
+      <li>Artems Cinematic Combat <span class="ver">1.5.0.2</span></li>
+      <li>Artems Cinematic Charges <span class="ver">1.0.6.1</span></li>
+      <li>Artems Lively Animations <span class="ver">1.3.7</span></li>
+      <li>Artems Better Party Visuals <span class="ver">1.0.8</span></li>
+      <li>Artems Nostalgic Conversation <span class="ver">1.0.8</span></li>
+      <li>Artems Better UI Visuals <span class="ver">1.0.5</span></li>
+      <li>Immortalis TAOM <span class="ver">1.5.7.2</span></li>
     </ol>
 
     <h3>Good to know</h3>
     <ul>
-      <li>Artems Chariots, if you use it: tick it after LOTRLOME Armory and before the AIO. A message at the main menu says when the order is wrong.</li>
+      <li>Artems Chariots is the only covered mod that goes above the AIO. A message at the main menu says when the order is wrong.</li>
+      <li>Artem's other mods go below the AIO, and Immortalis TAOM last, as in the list.</li>
+      <li>Retinues, if you use it: tick it after Bodyguards Reloaded.</li>
+      <li>Perfect Fire Arrows, Artems Nostalgic Conversation, Artems Better UI Visuals, Age of the Ring Music and Birth and Aging Options need no switch in the AIO.</li>
+      <li>Don't tick TAOM Voices on Bannerlord 1.5.7.</li>
       <li>Single player only for now.</li>
     </ul>
   </section>
@@ -289,21 +302,24 @@
     <h3>TAOM AIO Compatibility Patch</h3>
     <p>By MinimalCash63. It covers these mods; none of their files are included.</p>
     <ul>
-      <li>Retinues by bolaft</li>
-      <li>Hold the Line - Infantry AI by UirosRios</li>
-      <li>Bodyguards - Companion Escort Overhaul by Exiur, based on Bodyguards by carbon198</li>
-      <li>Xorberax's Legacy and Dismemberment Plus by TheSchwarz1, original mods by Xorberax, used with his permission</li>
-      <li>Improved Garrisons by Sidies</li>
-      <li>Party Quality by ormuszeus</li>
-      <li>Diplomacy by the Diplomacy Team</li>
-      <li>Fourberie by Spinozart1</li>
+      <li>Retinues by bolaft (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/8847">Nexus 8847</a>)</li>
+      <li>Hold the Line - Infantry AI by UirosRios (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/14409">Nexus 14409</a>)</li>
+      <li>Bodyguards - Companion Escort Overhaul by Exiur, based on Bodyguards by carbon198 (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/9492">Nexus 9492</a>)</li>
+      <li>Xorberax's Legacy and Dismemberment Plus by TheSchwarz1, original mods by Xorberax (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/3462">Nexus 3462</a>, <a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/2190">Nexus 2190</a>), used with his permission</li>
+      <li>Improved Garrisons by Sidies (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/688">Nexus 688</a>)</li>
+      <li>Party Quality by ormuszeus (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/12979">Nexus 12979</a>)</li>
+      <li>Diplomacy by the Diplomacy Team (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/832">Nexus 832</a>)</li>
+      <li>Fourberie by Spinozart1 (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/2969">Nexus 2969</a>)</li>
+      <li>Tier Visual by Alex822007 (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/12004">Nexus 12004</a>)</li>
       <li>Immortalis by Forever: TAOM edition "Immortalis TAOM" (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/15088">Nexus 15088</a>), main page (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/14892">Nexus 14892</a>). Downloads and bug reports for Immortalis belong on its Nexus pages.</li>
       <li>Artem Core, Artems Cinematic Combat, Artems Cinematic Charges, Artems Lively Animations, Artems Better Party Visuals and Artems Chariots by Artem (<a href="https://www.patreon.com/ArtemOfficial">patreon.com/ArtemOfficial</a>). Downloads and bug reports for his mods belong on his pages.</li>
+      <li>Immersive Battlefields by ShutUpMalfoy (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/4633">Nexus 4633</a>)</li>
+      <li>More Formation Banners by hinsterbender (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/12845">Nexus 12845</a>)</li>
+      <li>Realistic Blood by Ulfkarl (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/8328">Nexus 8328</a>)</li>
       <li>Dual Wield by the TAOM mod developers</li>
-      <li>Tier Visual by Alex822007</li>
       <li>Bannerlord Co-op by the Bannerlord Co-op team: this module only reads whether Co-op is running, so it can stand aside.</li>
     </ul>
-    <p>Licence: free to use, ask to copy. Use it in your own games. Don't re-upload it or share changed copies without permission. See its <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/blob/main/LICENSE">LICENSE</a>. Links to each mod's own page are in the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat#credits">README</a>.</p>
+    <p>Licence: free to use, ask to copy. Use it in your own games. Don't re-upload it or share changed copies without permission. See its <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/blob/main/LICENSE">LICENSE</a>. The same list is in its <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat#credits">README</a>.</p>
 
     <h3>TAOM Extra Loading Screens</h3>
     <p>Module by MinimalCash63. Loading screen art by Hialdir; Linden; Caveman; инсайт (insit7151); sid7116; Khamzra Hamûlid, the Two-Crowned; SpaceGuy; Sleepy; Linus; TimeAndSpace; Elendil the Tall; Kysaro; Hircine; TukTuk; Beregond "le Fidèle"; Leonzzz. The artists posted these pictures in TAOM's official Screenshots channel on Discord. Loading window and picture loader by the TAOM team (loading window design by Kysaro); this module only adds pictures to it.</p>
@@ -324,7 +340,7 @@
     <svg class="rule" aria-hidden="true"><use href="#rule"/></svg>
     <p>TAOM (Tales from the Age of Men) belongs to its team. These are fan-made add-ons, not made by the TAOM team.</p>
     <p>Mount &amp; Blade II: Bannerlord belongs to TaleWorlds Entertainment. The Lord of the Rings and its names belong to their owners. This site is not affiliated with any of them.</p>
-    <p class="small tally-note">Download totals are read live from GitHub and add up the releases that are still up. Older releases that were deleted (AIO v1.5.8, v1.5.13 and v1.5.17) took their counts with them, so the totals start from the releases still up. For the Coodsz tools, only the all-in-one tools zip (from v1.2.0) is counted, not the separate launcher and server zips.</p>
+    <p class="small tally-note">Download totals are read live from GitHub and add up the releases that are still up; deleted releases are not counted. For the Coodsz tools, only the all-in-one tools zip is counted, not the separate launcher and server zips.</p>
   <p class="small" hidden>Visits: <span data-visits></span></p>
   <p class="small" data-privacy hidden>Visits are counted with GoatCounter, without cookies or personal data.</p>
   <p>Page updated 7 December 2026.</p>
