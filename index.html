@@ -85,15 +85,15 @@
     <h2 id="aio-title">TAOM AIO Compatibility Patch</h2>
     <p class="meta"><span data-version="aio">Latest version</span> &middot; Bannerlord 1.5.7 &middot; TAOM 2.0.41 or newer</p>
 
-    <p class="lead">Makes popular Bannerlord mods work with TAOM 2.0.41 or newer on Bannerlord 1.5.7, in single player and co-op. It doesn't edit or replace those mods; install them from their own pages.</p>
-    <p>Each mod has one switch in Mod Options (MCM), on the "TAOM AIO Compatibility Patch" page. A switch only does something when its mod is ticked. Most need a restart; the big-battle settings apply from the next battle.</p>
+    <p class="lead">Makes popular Bannerlord mods work with TAOM 2.0.41 or newer on Bannerlord 1.5.7. Single player only for now. It doesn't edit or replace those mods; install them from their own pages.</p>
+    <p>Each mod has its own group in Mod Options (MCM), on the "TAOM AIO Compatibility Patch" page, with a main switch first. A switch only does something when its mod is ticked. Changing a main switch needs a restart; each setting's description says whether it needs a restart, applies from the next battle or can be changed mid-game.</p>
 
     <div class="actions">
       <a class="btn primary" data-download="aio" href="https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest"><svg aria-hidden="true"><use href="#i-down"/></svg><span>Download</span></a>
       <a class="btn" href="https://github.com/MinimalCash63/TAOM-AIO-Compat"><svg aria-hidden="true"><use href="#i-page"/></svg>GitHub page</a>
       <a class="btn" href="https://github.com/MinimalCash63/TAOM-AIO-Compat/issues"><svg aria-hidden="true"><use href="#i-quill"/></svg>Report a bug</a>
     </div>
-    <p class="small">Also under <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest">Releases</a>. The zip holds the <code>TAOM-AIO-Compat</code> folder. Played in single player on v1.5.51; many parts new since v1.5.24 have not each been seen in a running game yet.</p>
+    <p class="small">Also under <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/releases/latest">Releases</a>. The zip holds the <code>TAOM-AIO-Compat</code> folder. Played in single player on v1.5.51. v1.5.68 has not been started in a game yet. v1.5.67, the version before it, was started once in single player on 7 December 2026 for about ten minutes (a new campaign and a few short fights), with no crash and no error from this module. The v1.5.68 changes and the other parts added since v1.5.52 were checked against the real game and mod files but have not each been seen in a running game.</p>
     <p class="small tally" hidden>Downloaded <span data-downloads="aio"></span> times so far</p>
 
     <h3>Install</h3>
@@ -107,44 +107,50 @@
     <h3>Good to know</h3>
     <ul>
       <li>Libraries: TAOM 2.0.41 provides Harmony, ButterLib, UIExtenderEx and Mod Configuration Menu itself. Keep its four library entries ticked, right after TAOM Dependencies and above Native. Don't install separate copies or the old Nexus dependency patch.</li>
-      <li>Co-op: every player needs the same version of this module, the same mods and the same switches. Limitless, its big-battle options, Diplomacy, AI Influence, Fourberie and RBM are single player only; untick them before co-op.</li>
-      <li>RBM is back, with TAOM's balance: one switch makes RBM run on TAOM's items, prices and money (single player only). Tick RBM near the end of the list, after Hold the Line, and start a new campaign the first time you play with it.</li>
-      <li>TAOM Voices is on hold. The mod author has hidden the mod; support returns when it is re-released.</li>
+      <li>Single player only for now.</li>
+      <li>RBM (Realistic Battle Mod) is no longer supported (v1.5.53). Its switch is gone. With RBM ticked, RBM runs with its own values next to TAOM's; that is not covered.</li>
+      <li>Immortalis: covered by the switches "Armour kinds for Immortalis" and "TAOM's rules next to Immortalis" and one Diplomacy setting. They do nothing unless Immortalis TAOM is ticked.</li>
+      <li>TAOM Voices is no longer supported (v1.5.55). Do not tick it on Bannerlord 1.5.7: this module no longer guards its campaign start, so an error in it can make loading repeat forever.</li>
+      <li>Limitless, RTS Camera and BattleSize Resized: this module no longer has anything for them (v1.5.53, v1.5.55). Bigger battles now come from Immortalis.</li>
       <li>Update notice: the mod tells you at the main menu when a new version is out. To turn it off: Mod Options &gt; TAOM AIO Compatibility Patch &gt; Warnings &gt; "Check for updates at the main menu".</li>
-      <li>RTS Camera: you don't need it with TAOM unless another mod requires it. TAOM has its own commander's camera (Seat of Seeing) and order system (Marshal's Word).</li>
     </ul>
 
     <details>
       <summary>What each switch does</summary>
       <ul>
-        <li>Retinues: its Troops button on TAOM's map bar, co-op guards, and its editor button on TAOM's encyclopedia pages.</li>
+        <li>Retinues: its Troops button on TAOM's map bar and its editor button on TAOM's encyclopedia pages.</li>
         <li>Hold the Line: its Depth morale works under TAOM; TAOM's battle AI leads, culture discipline, TAOM's brace list, and a faster cavalry check for big battles.</li>
         <li>Bodyguards: no crash entering towns, castles and villages; escorts there and in hideouts (single player); pay in the daily wage; your culture's guard troop; its button on TAOM's hero page.</li>
-        <li>TAOM Voices: on hold (see above).</li>
-        <li>Xorberax's Legacy: TAOM's trolls, mumakil, spiders and Sauron keep TAOM's own hit rules; banks tied to the town treasury.</li>
+        <li>Xorberax's Legacy: TAOM's trolls, mumakil, spiders and Sauron keep TAOM's own hit rules; banks tied to the town treasury; bleeding soldiers slow down instead of standing still.</li>
         <li>Improved Garrisons: TAOM's party, food and money rules stay in charge, with its garrison costs on top; TAOM defaults button.</li>
-        <li>Dual Wield: TAOM's dual-wielding troops with a corrected troop list; no separate Dual Wield - TAOM module needed.</li>
+        <li>Dual Wield: no switch any more (v1.5.55). Use Dual Wield 0.10.9 or newer, which ships the corrected TAOM troop list itself; no separate Dual Wield - TAOM module needed.</li>
         <li>Dismemberment Plus: dismemberment that fits TAOM's races; creatures are never cut.</li>
         <li>Party Quality: doesn't reveal parties that TAOM's Hidden Hosts keeps hidden.</li>
-        <li>Limitless (single player): fewer crashes at the start of big battles, battle-size and first-wave settings, formation and reinforcement options, and keeps TAOM's creature mounts on the field.</li>
         <li>TAOM escape menu: every button fits in the pause menu.</li>
         <li>Diplomacy (single player): Diplomacy works inside TAOM's diplomacy rules; its civil wars are off.</li>
-        <li>AI Influence (single player): doesn't cancel TAOM's alliances and wars, gives it a Middle-earth world, and stops its fief and clan moves.</li>
         <li>Fourberie (single player): guards against errors with TAOM's races and items; TAOM troops, prices and bandits.</li>
-        <li>RBM (single player): RBM's armour, damage, posture and battle AI run on TAOM's items; prices and money stay TAOM's.</li>
         <li>Your realm: no mercenaries of the other side (single player).</li>
         <li>Middle-earth sellswords: four mercenary companies in new campaigns.</li>
         <li>More Formation Banners: back flags follow TAOM's banner rule.</li>
         <li>Immersive Battlefields and Realistic Blood: sounds and looks that fit TAOM, on your PC.</li>
-        <li>RTS Camera: a menu line and one marker display. BattleSize Resized: its helmet swap is off.</li>
         <li>TAOM item names: an item's culture tag comes first, e.g. "[Mordor] Fine Uruk Sword VI".</li>
         <li>Tier Visual: weighted troops (&times;2, &times;3) keep their tier colour; TAOM colours; tier line on locked recruit slots.</li>
         <li>Culture tags on troop names: TAOM's caravan troops, militia and spider riders get a culture tag, e.g. "[Erebor] Caravan Guard".</li>
+        <li>Horn blowers in battles and sieges (single player): TAOM's horn blowers, until now only in TAOM's muster battles, also in campaign battles, sieges, sally-outs and Custom Battles. Not each seen in a running game yet.</li>
+        <li>Armour kinds for Immortalis: adds TAOM's and the Armory's armour pieces to Immortalis' armour list in memory, so its armour material rule knows which pieces are mail, scale or plate. For <a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/15088">Immortalis TAOM</a> by Forever; no Immortalis file is included or changed. Not each seen in a running game yet.</li>
+        <li>TAOM's rules next to Immortalis: three settings keep TAOM's starting gold, TAOM's looters and bandit sizes, and TAOM's companion limit. Not each seen in a running game yet.</li>
+        <li>Vanilla items: "Hide unused vanilla items" (single player) takes vanilla pieces that nobody in a TAOM campaign wears out of shops, loot and prizes; "TAOM names for vanilla items" gives 146 vanilla items a Middle-earth name. In a new campaign a town's shop does not start with other peoples' gear; the Falchion is Harad's weapon and the Steppe War Bow is Rh&ucirc;n's. Not each seen in a running game yet.</li>
+        <li>Each people's own stealth kit and enlistment bow (single player): each of the 30 peoples has a stealth kit in gear its own troops wear, and the enlistment kits of Khand, Shaghana, Abanissa and Harad hand out a bow of that people. Some kit pieces show a neighbouring people's tag, because TAOM dresses those peoples that way. Not started in a game yet.</li>
+        <li>Artem Core, Artems Cinematic Combat and Artems Cinematic Charges (single player, three switches): dwarves, trolls, Sauron, the Nazg&ucirc;l and TAOM's other creatures stay out of kill moves and the other paired moves; your mouse and keys start no moves for your hero while you command from above. His mods come from his Patreon page (<a href="https://www.patreon.com/ArtemOfficial">patreon.com/ArtemOfficial</a>). Not each seen in a running game yet.</li>
+        <li>Tournaments: one bet, in round one: you bet once, before your round one match. Off: a bet before every round, as in the game. Not each seen in a running game yet.</li>
+        <li>Mod buttons on TAOM's map bar: Retinues' Troops button, Artem's calendar, Diplomacy's war bar below TAOM's, an optional Fourberie button (off by default), and TAOM's own icons for Fiefs and Cheats. Not each seen in a running game yet.</li>
+        <li>Artems Lively Animations and Artems Better Party Visuals (single player, two switches): TAOM's creatures and anyone who can dual wield get no wounds and no scared reaction from Lively; the extra map figures get their own race and are spaced for TAOM's smaller figure size. Not each seen in a running game yet.</li>
+        <li>Artems Chariots (single player): TAOM's Wainrider chariots keep TAOM's rider animations; two new tier 6 chariot troops for Rh&ucirc;n and Khand; Middle-earth names and set prices for his items (Chariot Team 167,757, each cart 9,759: together the price of TAOM's own Wainrider War Chariot); his Hitch button is off by default. Not each seen in a running game yet.</li>
       </ul>
-      <p>The full tested load order, known issues and planned mods are on the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat">GitHub page</a>.</p>
+      <p>The full tested load order and known issues are on the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat">GitHub page</a>.</p>
     </details>
 
-    <p class="note"><strong>Reporting a bug:</strong> open an issue with your mod list, single player or co-op, and <code>Documents\Mount and Blade II Bannerlord\Logs\taom_aio_compat.log</code> renamed to <code>.txt</code>. Remove your Steam id and user name first.</p>
+    <p class="note"><strong>Reporting a bug:</strong> open an issue with your mod list and <code>Documents\Mount and Blade II Bannerlord\Logs\taom_aio_compat.log</code> renamed to <code>.txt</code>. Remove your Steam id and user name first.</p>
   </section>
 
 
@@ -211,9 +217,9 @@
   <section id="load-order" aria-labelledby="lo-title">
     <p class="kicker">Chapter IV</p>
     <h2 id="lo-title">Load order</h2>
-    <p class="meta">Single player &middot; Bannerlord 1.5.7 &middot; TAOM 2.0.42 &middot; AIO v1.5.52</p>
+    <p class="meta">Single player &middot; Bannerlord 1.5.7 &middot; TAOM 2.0.42 &middot; AIO v1.5.68</p>
 
-    <p class="lead">The order we play with, top to bottom in the launcher. Every module's own load-order rules are met in this order.</p>
+    <p class="lead">The tested order, top to bottom in the launcher. Every module's own load-order rules are met in this order.</p>
     <p>You can leave out any of the optional mods you don't use. Keep the ones you do use in the same order.</p>
 
     <ol class="load-order">
@@ -232,16 +238,13 @@
       <li>Dual Wield <span class="ver">0.10.9</span></li>
       <li>TAOM <span class="ver">2.0.42</span></li>
       <li>TAOM Map <span class="ver">2.0.42</span></li>
-      <li>TAOM AIO Compatibility Patch <span class="ver">1.5.52</span></li>
+      <li>TAOM AIO Compatibility Patch <span class="ver">1.5.68</span></li>
       <li>TAOM - Age of the Ring Music <span class="ver">1.1.0</span></li>
       <li>Xorberax's Legacy <span class="ver">1.0.8.8</span></li>
       <li>Diplomacy <span class="ver">1.5.7</span></li>
-      <li>AI Influence <span class="ver">7.0.6</span></li>
       <li>Fourberie <span class="ver">1.5.7.0</span></li>
       <li>Bodyguards Reloaded <span class="ver">1.2.13</span></li>
       <li>Retinues <span class="ver">2.0.0.16</span></li>
-      <li>Limitless <span class="ver">1.0.2.2</span></li>
-      <li>BattleSize Resized <span class="ver">2.0.4</span></li>
       <li>Dismemberment Plus <span class="ver">2.0.8.8</span></li>
       <li>Realistic Blood <span class="ver">1.1.7</span></li>
       <li>Perfect Fire Arrows <span class="ver">6.8.3</span></li>
@@ -251,15 +254,14 @@
       <li>Tier Visual <span class="ver">2.6</span></li>
       <li>Improved Garrisons <span class="ver">4.3.1.0</span></li>
       <li>Hold the Line <span class="ver">b0.2.5</span></li>
-      <li>RBM (Realistic Battle Mod) <span class="ver">4.8.2</span></li>
       <li>TAOM Extra Loading Screens <span class="ver">1.0.2</span></li>
     </ol>
 
     <h3>Good to know</h3>
     <ul>
-      <li>RBM: tick it below TAOM, as in the list, and use the AIO v1.5.52 or newer, which runs RBM with TAOM's balance. Start a new campaign the first time you play with it.</li>
-      <li>Leave RTS Camera and RTS Camera Command System unticked. TAOM has its own commander's camera and order system.</li>
-      <li>Leave Coop and TAOM.CoopCompat unticked in single player. They are for co-op only.</li>
+      <li>RBM (Realistic Battle Mod) is no longer supported (v1.5.53) and is not in this list.</li>
+      <li>Artems Chariots, if you use it: tick it after LOTRLOME Armory and before the AIO. A message at the main menu says when the order is wrong.</li>
+      <li>Single player only for now.</li>
     </ul>
   </section>
 
@@ -289,26 +291,23 @@
     <h2 id="cr-title">Credits and licences</h2>
 
     <h3>TAOM AIO Compatibility Patch</h3>
-    <p>By MinimalCash63. It covers these mods; none of their files are included, apart from the Dual Wield - TAOM troop list, used with permission.</p>
+    <p>By MinimalCash63. It covers these mods; none of their files are included.</p>
     <ul>
       <li>Retinues by bolaft</li>
       <li>Hold the Line - Infantry AI by UirosRios</li>
       <li>Bodyguards - Companion Escort Overhaul by Exiur, based on Bodyguards by carbon198</li>
-      <li>Voices of the Age of Men by Theb0yys</li>
       <li>Xorberax's Legacy and Dismemberment Plus by TheSchwarz1, original mods by Xorberax, used with his permission</li>
-      <li>Realistic Battle Mod (RBM) by Marnah93 and Philozoraptor; parts of the RBM switch come from the TAOM team's RBM patch by Theb0yys, used with permission</li>
       <li>Improved Garrisons by Sidies</li>
       <li>Party Quality by ormuszeus</li>
-      <li>Limitless by BlocTheWorker, used with his permission</li>
       <li>Diplomacy by the Diplomacy Team</li>
-      <li>AI Influence by MFive</li>
       <li>Fourberie by Spinozart1</li>
-      <li>BattleSize Resized by Vombora</li>
+      <li>Immortalis by Forever: TAOM edition "Immortalis TAOM" (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/15088">Nexus 15088</a>), main page (<a href="https://www.nexusmods.com/mountandblade2bannerlord/mods/14892">Nexus 14892</a>). Downloads and bug reports for Immortalis belong on its Nexus pages.</li>
+      <li>Artem Core, Artems Cinematic Combat, Artems Cinematic Charges, Artems Lively Animations, Artems Better Party Visuals and Artems Chariots by Artem (<a href="https://www.patreon.com/ArtemOfficial">patreon.com/ArtemOfficial</a>). Downloads and bug reports for his mods belong on his pages.</li>
       <li>Dual Wield and Dual Wield - TAOM by the TAOM mod developers</li>
       <li>Tier Visual by Alex822007</li>
-      <li>Bannerlord Co-op by the Bannerlord Co-op team</li>
+      <li>Bannerlord Co-op by the Bannerlord Co-op team: this module only reads whether Co-op is running, so it can stand aside.</li>
     </ul>
-    <p>Licence: free to use, ask to copy. Use it in your own games, single player and co-op. Don't re-upload it or share changed copies without permission. See its <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/blob/main/LICENSE">LICENSE</a>. Links to each mod's own page are in the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat#credits">README</a>.</p>
+    <p>Licence: free to use, ask to copy. Use it in your own games. Don't re-upload it or share changed copies without permission. See its <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/blob/main/LICENSE">LICENSE</a>. Links to each mod's own page are in the <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat#credits">README</a>.</p>
 
     <h3>TAOM Extra Loading Screens</h3>
     <p>Module by MinimalCash63. Loading screen art by Hialdir; Linden; Caveman; инсайт (insit7151); sid7116; Khamzra Hamûlid, the Two-Crowned; SpaceGuy; Sleepy; Linus; TimeAndSpace; Elendil the Tall; Kysaro; Hircine; TukTuk; Beregond "le Fidèle"; Leonzzz. The artists posted these pictures in TAOM's official Screenshots channel on Discord. Loading window and picture loader by the TAOM team (loading window design by Kysaro); this module only adds pictures to it.</p>
@@ -332,7 +331,7 @@
     <p class="small tally-note">Download totals are read live from GitHub and add up the releases that are still up. Older releases that were deleted (AIO v1.5.8, v1.5.13 and v1.5.17) took their counts with them, so the totals start from the releases still up. For the Coodsz tools, only the all-in-one tools zip (from v1.2.0) is counted, not the separate launcher and server zips.</p>
   <p class="small" hidden>Visits: <span data-visits></span></p>
   <p class="small" data-privacy hidden>Visits are counted with GoatCounter, without cookies or personal data.</p>
-  <p>Page updated 24 November 2026.</p>
+  <p>Page updated 7 December 2026.</p>
   </footer>
 </main>
 
