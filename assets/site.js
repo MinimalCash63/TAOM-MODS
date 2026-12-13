@@ -9,7 +9,7 @@
   var mods = {
     aio: { repo: "MinimalCash63/TAOM-AIO-Compat", zip: "TAOM-AIO-Compat-", count: /^TAOM-AIO-Compat-.*\.zip$/ },
     ls: { repo: "MinimalCash63/TAOM-Extra-Loading-Screens", zip: "TAOM-ExtraLoadingScreens-", count: /^TAOM-ExtraLoadingScreens-.*\.zip$/ },
-    tools: { repo: "Coodsz/Coodsz-TAOM", count: /^Coodsz-TAOM-Tools-.*\.zip$/ }
+    tools: { repo: "haterade22/TAOM-CoopTools-Releases", count: /^Coodsz-TAOM-Tools-.*\.zip$/ }
   };
   var rel = window.TAOM_RELEASES || {};
   Object.keys(mods).forEach(function (key) {
