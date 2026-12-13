@@ -11,6 +11,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <script src="releases.js" defer></script>
+<script src="changelog.js" defer></script>
 <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -66,7 +67,7 @@
     <h1>TAOM Mods</h1>
     <p class="subtitle">Add-on mods for Tales from the Age of Men, by MinimalCash63</p>
     <nav aria-label="Sections">
-      <a href="#aio">AIO Patch</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#loading-screens">Loading Screens</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#coop-tools">Co-op Tools</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#load-order">Load order</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#github">On GitHub</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#credits">Credits</a>
+      <a href="#changelog">Changelog</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#aio">AIO Patch</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#loading-screens">Loading Screens</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#coop-tools">Co-op Tools</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#load-order">Load order</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#github">On GitHub</a> <span class="sep" aria-hidden="true">&middot;</span> <a href="#credits">Credits</a>
     </nav>
   </header>
 
@@ -74,9 +75,23 @@
 
   <p>Two mods for TAOM (Tales from the Age of Men), the Lord of the Rings mod for Mount &amp; Blade II: Bannerlord 1.5.7. Each one is a separate module you add to Bannerlord's <code>Modules</code> folder next to TAOM. Further down: a link to the TAOM co-op tools and the full <a href="#load-order">load order</a>.</p>
 
-
   <figure class="plate">
     <img src="assets/img/hialdir-03-1600.webp" srcset="assets/img/hialdir-03-800.webp 800w, assets/img/hialdir-03-1600.webp 1600w" sizes="(max-width: 880px) 100vw, 880px" width="1600" height="667" alt="A horned rider leads an army across hills at sunset">
+    <figcaption>Picture by Hialdir</figcaption>
+  </figure>
+
+  <section id="changelog" aria-labelledby="cl-title">
+    <h2 id="cl-title">Changelog</h2>
+    <p class="meta">What changed in each release of the two mods, newest first</p>
+    <div data-changelog>
+      <p class="small">The changes of each release are on its GitHub page: <a href="https://github.com/MinimalCash63/TAOM-AIO-Compat/releases">TAOM AIO Compatibility Patch</a>, <a href="https://github.com/MinimalCash63/TAOM-Extra-Loading-Screens/releases">TAOM Extra Loading Screens</a>.</p>
+    </div>
+    <p class="small">The co-op tools have their own release notes on <a href="https://github.com/haterade22/TAOM-CoopTools-Releases/releases">the TAOM team's page</a>.</p>
+  </section>
+
+
+  <figure class="plate">
+    <img src="assets/img/hialdir-02-1600.webp" srcset="assets/img/hialdir-02-800.webp 800w, assets/img/hialdir-02-1600.webp 1600w" sizes="(max-width: 880px) 100vw, 880px" width="1600" height="667" loading="lazy" alt="Archers on a castle wall look down on an army climbing a green hillside">
     <figcaption>Picture by Hialdir</figcaption>
   </figure>
 
@@ -111,7 +126,7 @@
       <li>Immortalis: covered by the switches "Armour kinds for Immortalis" and "TAOM's rules next to Immortalis" and one Diplomacy setting. They do nothing unless Immortalis TAOM is ticked. Tick it last.</li>
       <li>Artem's mods: Artems Chariots goes above the AIO, his other mods below it.</li>
       <li>Smithing Essentials: use the author's TAOM Edition file and tick it right after the AIO.</li>
-      <li>Update notice: the mod tells you at the main menu when a new version is out. To turn it off: Mod Options &gt; TAOM AIO Compatibility Patch &gt; Warnings &gt; "Check for updates at the main menu".</li>
+      <li>Update notice: the mod tells you at the main menu when a new version is out. To turn it off, switch off "Check for updates at the main menu".</li>
     </ul>
 
     <details>
@@ -184,7 +199,7 @@
 
     <h3>Good to know</h3>
     <ul>
-      <li>The pictures show only while TAOM's own setting "Themed Loading Screens" is on (Mod Options &gt; TAOM - Tales From the Age of Men &gt; Menus &amp; Loading Screens; on by default).</li>
+      <li>The pictures show only while TAOM's own setting "Themed Loading Screens" is on (on by default).</li>
       <li>Co-op: loading screens are drawn on each player's own PC; nothing is shared. Either every player ticks this module or nobody does.</li>
       <li>Update notice: the mod tells you at the main menu when a new version is out. To turn it off, set <code>CheckForUpdates=false</code> in <code>Documents\Mount and Blade II Bannerlord\Configs\TAOM_ExtraLoadingScreens\settings.txt</code>.</li>
       <li>To remove it, untick it in the launcher or delete the folder. Saves are not affected.</li>

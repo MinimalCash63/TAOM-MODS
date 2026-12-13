@@ -1,4 +1,4 @@
-// Fills in each mod's version and direct download link from releases.js,
+// Fills in each mod's version and direct download link from releases.js, builds the changelog from changelog.js,
 // shows GitHub download totals, and (once a GoatCounter code is set) the visit counter.
 // Without scripts the buttons still work: they open the mod's latest release page.
 (function () {
@@ -26,6 +26,57 @@
       el.textContent = "Version " + v;
     });
   });
+
+  // ---- changelog from changelog.js: first five entries open, the rest under "Older changes" ----
+  (function () {
+    try {
+    var box = document.querySelector("[data-changelog]");
+    var log = window.TAOM_CHANGELOG;
+    if (!box || !Array.isArray(log) || !log.length) return;
+    var names = { aio: "TAOM AIO Compatibility Patch", ls: "TAOM Extra Loading Screens" };
+    var OPEN = 5;
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text) e.textContent = text;
+      return e;
+    }
+    function entry(c) {
+      if (!c || !Object.prototype.hasOwnProperty.call(names, c.mod) || !/^v[0-9][0-9A-Za-z.]*$/.test(c.version || "") || !Array.isArray(c.changes)) return null;
+      var li = el("li", "cl-entry");
+      var head = el("p", "cl-head");
+      var a = el("a", null, names[c.mod] + " " + c.version);
+      a.href = "https://github.com/" + mods[c.mod].repo + "/releases/tag/" + c.version;
+      head.appendChild(a);
+      if (c.date) head.appendChild(el("span", "cl-date", String(c.date)));
+      li.appendChild(head);
+      var ul = el("ul");
+      c.changes.forEach(function (line) { ul.appendChild(el("li", null, String(line))); });
+      li.appendChild(ul);
+      return li;
+    }
+    var first = el("ol", "changelog");
+    var rest = el("ol", "changelog");
+    first.setAttribute("role", "list");
+    rest.setAttribute("role", "list");
+    var n = 0;
+    log.forEach(function (c) {
+      var li = entry(c);
+      if (!li) return;
+      (n < OPEN ? first : rest).appendChild(li);
+      n++;
+    });
+    if (!n) return;
+    box.textContent = "";
+    box.appendChild(first);
+    if (rest.children.length) {
+      var d = el("details");
+      d.appendChild(el("summary", null, "Older changes"));
+      d.appendChild(rest);
+      box.appendChild(d);
+    }
+    } catch (e) { /* keep the plain links that are already on the page */ }
+  })();
 
   // ---- helpers: everything below fails quietly ----
   function fmt(n) {

@@ -170,6 +170,15 @@ summary::before { content: "\25B8"; display: inline-block; width: 1.1em; color: 
 details[open] summary::before { transform: rotate(90deg); }
 details > *:not(summary) { font-size: 1.02rem; }
 
+/* changelog */
+#changelog { margin-top: 1.8rem; }
+.changelog { list-style: none; padding: 0; margin: .8rem 0 .4rem; }
+.cl-entry { margin: 0 0 .9rem; padding: .05rem 0 .05rem 1rem; border-left: 3px double var(--rule); }
+.cl-head { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .9rem; font-family: "IM Fell English SC", serif; font-size: 1.1rem; letter-spacing: .03em; }
+.cl-date { font-family: "EB Garamond", Garamond, serif; font-style: italic; font-size: .98rem; letter-spacing: 0; color: var(--ink-soft); white-space: nowrap; }
+.cl-entry ul { margin: .15rem 0 0; font-size: 1.02rem; }
+details .changelog { margin-top: .7rem; }
+
 /* buttons, like stamped labels */
 .actions { display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; margin: 1.6rem 0 .6rem; }
 .btn {
